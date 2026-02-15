@@ -1,0 +1,161 @@
+/* SheetsExplorer — нейтральная палитра, минималистичный стиль */
+
+:root {
+  --bg-page: #f0f0f0;
+  --bg-header: #e5e5e5;
+  --bg-card: #ffffff;
+  --border: #d0d0d0;
+  --text: #333333;
+  --text-muted: #6c757d;
+  --btn-primary-bg: #6c757d;
+  --btn-primary-border: #5a6268;
+  --btn-light-bg: #e9ecef;
+  --btn-light-border: #dee2e6;
+}
+
+.app-container {
+  min-height: 100vh;
+  background-color: var(--bg-page);
+  color: var(--text);
+}
+
+.app-header {
+  background-color: var(--bg-header);
+  border-bottom: 1px solid var(--border);
+}
+
+.app-header h1 {
+  color: var(--text);
+  font-weight: 600;
+}
+
+.app-header .text-muted {
+  color: var(--text-muted) !important;
+}
+
+/* Карточки */
+.card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+}
+
+.card-title {
+  color: var(--text);
+  font-weight: 600;
+}
+
+/* Кнопки — светлые нейтральные */
+.btn-primary {
+  background-color: var(--btn-primary-bg);
+  border-color: var(--btn-primary-border);
+}
+
+.btn-primary:hover {
+  background-color: #5a6268;
+  border-color: #545b62;
+}
+
+.btn-outline-primary {
+  color: #5a6268;
+  border-color: var(--btn-light-border);
+}
+
+.btn-outline-primary:hover {
+  background-color: var(--btn-light-bg);
+  border-color: #adb5bd;
+  color: #495057;
+}
+
+.btn-outline-secondary {
+  border-color: var(--btn-light-border);
+  color: var(--text-muted);
+}
+
+/* Таблица */
+.table {
+  --bs-table-bg: var(--bg-card);
+  --bs-table-striped-bg: rgba(0, 0, 0, 0.02);
+  --bs-table-hover-bg: rgba(0, 0, 0, 0.04);
+}
+
+.table thead th {
+  background-color: var(--bg-header);
+  border-color: var(--border);
+  color: var(--text);
+  font-weight: 600;
+}
+
+/* Диаграммы — рамка при наведении */
+.chart-wrap img {
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  transition: box-shadow 0.2s;
+}
+
+.chart-wrap img:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Модальное окно увеличения */
+.modal-content {
+  border: 1px solid var(--border);
+  border-radius: 6px;
+}
+
+.modal.show {
+  backdrop-filter: blur(2px);
+}
+
+/* Ответ нейросети — сохранение Markdown-форматирования */
+.ai-answer-body {
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+.ai-answer-body p {
+  margin-bottom: 0.5rem;
+}
+.ai-answer-body p:last-child {
+  margin-bottom: 0;
+}
+.ai-answer-body h1, .ai-answer-body h2, .ai-answer-body h3 {
+  margin-top: 1rem;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+}
+.ai-answer-body h1 { font-size: 1.25rem; }
+.ai-answer-body h2 { font-size: 1.1rem; }
+.ai-answer-body h3 { font-size: 1rem; }
+.ai-answer-body ul, .ai-answer-body ol {
+  margin-bottom: 0.5rem;
+  padding-left: 1.5rem;
+}
+.ai-answer-body li {
+  margin-bottom: 0.25rem;
+}
+.ai-answer-body code {
+  background: rgba(0, 0, 0, 0.06);
+  padding: 0.15em 0.35em;
+  border-radius: 4px;
+  font-size: 0.9em;
+}
+.ai-answer-body pre {
+  background: rgba(0, 0, 0, 0.06);
+  padding: 0.75rem;
+  border-radius: 4px;
+  overflow-x: auto;
+  margin-bottom: 0.5rem;
+}
+.ai-answer-body pre code {
+  padding: 0;
+  background: none;
+}
+.ai-answer-body strong {
+  font-weight: 600;
+}
+.ai-answer-body blockquote {
+  border-left: 4px solid var(--border);
+  padding-left: 1rem;
+  margin: 0.5rem 0;
+  color: var(--text-muted);
+}
